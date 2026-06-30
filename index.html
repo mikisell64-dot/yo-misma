@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YO MISMA</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+.contenedor{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    border-radius:10px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+    overflow:hidden;
+}
+
+.contenedor img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.informacion{
+    padding:25px;
+}
+
+.informacion h2{
+    color:#0066cc;
+    margin-bottom:20px;
+}
+
+.descripcion{
+    background:#eaf4ff;
+    padding:15px;
+    margin-bottom:15px;
+    border-left:6px solid #0066cc;
+    border-radius:5px;
+}
+
+button{
+    display:block;
+    margin:25px auto;
+    padding:12px 25px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#218838;
+}
+
+footer{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>YO MISMA</h1>
+
+<p>Puedes modificar este texto.</p>
+
+</header>
+
+<div class="contenedor">
+
+<!-- Cambia la imagen por la que desees -->
+<img src="FOTO.jpeg" alt="Imagen">
+
+<div class="informacion">
+
+<h2>PINKIS</h2>
+
+<div class="descripcion">
+<strong>YILIAN</strong><br>
+LE GUSTA DORMIR MUCHO
+NO ME GUSTA SER SOCIABLE
+LE ODIO AL PROFE ARIEL
+</div>
+
+<div class="descripcion">
+<strong>NAYDA</strong><br>
+LE GUSTA VER K-DRAMAS 
+ME CAEN MAL LAS QUE MIENTEN
+LE ODIO AL PROFE ARIEL
+</div>
+
+<div class="descripcion">
+<strong>BELEN</strong><br>
+LE GUSTA VER NOVELAS
+ME GUSTA EL DE QUINTO
+LE ODIO AL PROFE ARIEL 
+</div>
+
+<button onclick="mensaje()">Ver Mensaje</button>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 - Mi Página Web
+
+</footer>
+
+<script>
+
+function mensaje(){
+    alert("¡Puedes modificar el nombre, la imagen y las descripciones!");
+}
+
+</script>
+
+</body>
+</html>
